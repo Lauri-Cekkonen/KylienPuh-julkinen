@@ -1,29 +1,47 @@
 :root {
-  --sininen: #092b50;
-  --valkoinen: #ffffff;
-  --himmee-sininen: #edf1f5;
-  --musta: black;
+  /* Basic colours */
+  --forest-green: #244B3A;
+  --sage-green: #527B62;
+  --versatile-green: #557F65;
+  --pale-sage: #E3ECE5;
+  --light-sage-hover: #D2E1D6;
+  --sage-divider: #B9CBBE;
+  --white: #FFFFFF;
+  --black: #000000;
 
-  --color-topbar: var(--sininen);
-  --color-topbar-text: var(--valkoinen);
-  --color-sidebar: var(--himmee-sininen);
-  --color-sidebar-text: var(--sininen);
-  --color-sidebar-hover: #d8e1eb; 
+  /* Topbar */
+  --color-topbar: var(--forest-green);
+  --color-topbar-text: var(--white);
 
-  --color-page: var(--valkoinen);
-  --color-text: var(--musta);
-  --color-muted-text: var(--sininen);
-  --color-accent: #2878b8;
-  --color-divider: var(--sininen);
-  --color-footer: var(--sininen);
-  --color-footer-text: var(--valkoinen);
+  /* Sidebar */
+  --color-sidebar: var(--pale-sage);
+  --color-sidebar-text: var(--forest-green);
+  --color-sidebar-hover: var(--light-sage-hover);
+
+  /* Main content */
+  --color-page: var(--white);
+  --color-text: #26382E;
+  --color-muted-text: #65756A;
+
+  /* Accents and borders */
+  --color-accent: var(--sage-green);
+  --color-accent-dark: var(--forest-green);
+  --color-divider: var(--sage-divider);
+
+  /* Footer */
+  --color-footer: var(--forest-green);
+  --color-footer-text: var(--white);
+
+  /* Other */
   --color-overlay: rgba(0, 0, 0, 0.45);
 
+  /* Main dimensions */
   --topbar-height: 64px;
   --footer-height: 48px;
   --sidebar-width: 240px;
   --content-max-width: 1100px;
 
+  /* Spacing */
   --topbar-padding-x: 24px;
   --topbar-link-gap: 28px;
   --sidebar-padding-x: 20px;
@@ -37,6 +55,7 @@
   --footer-padding-x: 24px;
   --footer-link-gap: 24px;
 
+  /* Other settings */
   --content-line-height: 1.7;
   --border-radius: 8px;
   --mobile-breakpoint: 760px;
